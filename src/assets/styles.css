@@ -106,17 +106,20 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 68px;
-  gap: 20px;
+  min-height: 68px;
+  padding: 8px 0;
+  gap: 14px;
 }
 
 .brand-logo {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   font-weight: 800;
-  letter-spacing: 0.06em;
-  font-size: 18px;
+  letter-spacing: 0.05em;
+  font-size: 16.5px;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .brand-mark {
@@ -145,10 +148,11 @@ a {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 24px;
-  font-size: 14px;
+  gap: 15px;
+  font-size: 13px;
   font-weight: 500;
   color: var(--text-muted);
+  white-space: nowrap;
 }
 
 .nav-links a:hover,
@@ -163,7 +167,12 @@ a {
 .nav-cta-group {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.nav-cta-group .btn {
+  white-space: nowrap;
 }
 
 /* Buttons */
@@ -356,6 +365,7 @@ a {
 .section {
   padding: 64px 0;
   border-bottom: 1px solid var(--border);
+  scroll-margin-top: 84px;
 }
 
 .section-alt {

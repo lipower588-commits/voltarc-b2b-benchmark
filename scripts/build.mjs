@@ -105,17 +105,17 @@ function renderLayout({ title, description, routePath, activeNav, jsonLd = [], b
           <span class="brand-sub">C&amp;I &amp; MODULAR LiFePO4 BESS</span>
         </span>
       </a>
-      <nav class="nav-links" aria-label="Primary Navigation">
+      <nav class="nav-links" aria-label="Primary Navigation" translate="no">
         <a href="${href("/")}" class="${activeNav === "home" ? "active" : ""}">Overview</a>
-        <a href="${href("/products/")}" class="${activeNav === "products" ? "active" : ""}">BESS Products</a>
-        <a href="${href("/#calculator")}">Sizing &amp; 20GP Calculator</a>
+        <a href="${href("/products/")}" class="${activeNav === "products" ? "active" : ""}">Products</a>
+        <a href="${href("/#calculator")}">20GP Calculator</a>
         <a href="${href("/#compatibility")}">Inverter Matrix</a>
-        <a href="${href("/compliance/")}" class="${activeNav === "compliance" ? "active" : ""}">Certifications &amp; DG</a>
-        <a href="${href("/insights/")}" class="${activeNav === "insights" ? "active" : ""}">Engineering GEO Hub</a>
+        <a href="${href("/compliance/")}" class="${activeNav === "compliance" ? "active" : ""}">Certifications</a>
+        <a href="${href("/insights/")}" class="${activeNav === "insights" ? "active" : ""}">GEO Hub</a>
       </nav>
-      <div class="nav-cta-group">
-        <a href="${href("/admin-demo/")}" class="btn btn-sm btn-outline" title="Inspect 90-Day Attribution & B2B Lead Scoring">Attribution Console</a>
-        <a href="${href("/rfq/")}" class="btn btn-sm btn-primary">Request EPC / Wholesale Quote</a>
+      <div class="nav-cta-group" translate="no">
+        <a href="${href("/admin-demo/")}" class="btn btn-sm btn-outline" title="Inspect 90-Day Attribution & B2B Lead Scoring">Lead Console</a>
+        <a href="${href("/rfq/")}" class="btn btn-sm btn-primary">Request B2B Quote</a>
       </div>
     </div>
   </header>
@@ -389,7 +389,7 @@ function buildHomePage() {
       </div>
 
       <div class="filter-bar">
-        <input type="search" id="inverter-search" class="input" placeholder="Search inverter brand or series (e.g., Deye, Victron, SMA, Solis, 100K)..." style="max-width:380px;">
+        <input type="search" id="inverter-search" class="input" placeholder="Search inverter brand or series (e.g., Deye, Victron, SMA, Solis)..." style="max-width:440px;flex:1 1 320px;">
         <button type="button" class="filter-btn active" data-inv-filter="ALL">All Topologies</button>
         <button type="button" class="filter-btn" data-inv-filter="LV 51.2V">LV 51.2V</button>
         <button type="button" class="filter-btn" data-inv-filter="HV">HV 200–850V</button>

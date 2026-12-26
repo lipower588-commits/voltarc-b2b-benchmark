@@ -1,0 +1,16 @@
+{
+  "name": "voltarc-b2b-ess-benchmark",
+  "version": "1.0.0",
+  "description": "Industrial B2B Independent Website Benchmark — C&I Liquid-Cooled & Modular LiFePO4 Energy Storage Systems (Prerendered SEO/GEO + Interactive Engineering Calculators + SQLite Attribution Backend)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/build.mjs && node server/index.mjs",
+    "serve": "node server/index.mjs",
+    "test": "node scripts/build.mjs && node tests/verify.mjs"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
